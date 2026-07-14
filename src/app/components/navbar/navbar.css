@@ -1,0 +1,42 @@
+/* Navbar Background */
+.navbar{
+    background: linear-gradient(to right, #111111, #1c1c1c);
+    border-bottom: 2px solid #272520;
+    padding: 15px 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Brand/Logo */
+.navbar-brand{
+    color: #dfd6b9 !important;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Navigation Links */
+.navbar-nav .nav-link{
+    color: #f5f5f5 !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover{
+    color: #60501f !important;
+    transform: translateY(-2px);
+}
+
+/* Active Link */
+.navbar-nav .nav-link.active{
+    color: #dad3c0 !important;
+    border-bottom: 2px solid #d4af37;
+}
+
+/* Mobile Toggle Button */
+.navbar-toggler{
+    border: 1px solid #d4af37;
+}

@@ -1,0 +1,24 @@
+accordion{
+    margin: 40px auto;
+    width: 90%;
+}
+
+.accordion-item{
+    background-color: #731515;
+    border: 1px solid #a25757;
+}
+
+.accordion-button{
+    background-color: #050000;
+    color: white;
+}
+
+.accordion-button:not(.collapsed){
+    background-color: #050000;
+    color: white;
+}
+
+.accordion-body{
+    background-color: #9b9cbe;
+    color: rgb(8, 0, 0);
+}
